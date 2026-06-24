@@ -1,0 +1,112 @@
+/* This is a CSS comment.
+Always comment your work to explain what you're doing */
+ 
+body {
+  background-color: #345F9D;
+  background-image: url("pics/Cier_Geographical.jpeg");
+  background-repeat: no-repeat;
+  background-size:cover;
+  /*Change the background to whatever suits your page!*/
+}
+ 
+h1 {
+  font-size: 50px;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+  text-transform: uppercase;
+  color: white;
+  text-align: center;
+}
+
+h2 {
+  font-size: 50px;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+  text-transform: uppercase;
+  color: white;
+  text-align: center;
+}
+h3 {
+  font-size: 18px;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+  text-transform: uppercase;
+  color: white;
+  text-align: center;
+}
+p {
+  font-size: 16px;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+  color: white;
+  text-align: center;
+}
+ 
+a {
+	font-size: 16px;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+  color: white;
+  text-align: center;
+}
+
+.item-section {
+  border-radius: 10px;
+  /*border-radius causes the box borders to have a rounded edge.*/
+	text-align: center;
+	margin: auto;
+	padding: 20px;
+	width: 1050px;
+	margin-top:10px;
+
+}
+
+.image {
+	margin:auto;
+	
+}
+
+       
+        .image:hover {
+            color: #111;
+            background: greenyellow;
+            box-shadow: 100px 0px 400px 50px greenyellow;
+			border-radius: 10%;
+        }
+
+
+.image {
+  width: 300px;
+  border-radius: 8px; /* Optional: rounds image corners */
+  /* Smooth transition for the shadow property */
+  transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+ 
+#header ul {
+  /*This selection selects all unordered lists within the 'header' ID*/
+  display: flex;
+  /*Display flex allows the tags inside it to enter flex space.*/
+  justify-content: space-between;
+  /*Justify-content is used to space the items within the flex space*/
+}
+ 
+#header li {
+  list-style-type: none;
+  /*This property causes the dot-points next to the list to disappear*/
+  width: 40%;
+  /*A percentage value can be given to width so that it takes up 40% of the space of the parent element*/
+  background-color: #F4C277;
+  border: 5px white solid;
+  /*The border value is a set of 3 things: thickness of border, colour of border, line style*/
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+}
+div {
+  background-color: rgba(0, 0, 0, 0.5); /* 50% transparent black */
+}
+
+
+#header {
+  text-align: center;
+}
+ 
+#footer {
+  color: white;
+  text-align: center;
+}

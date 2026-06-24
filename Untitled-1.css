@@ -1,0 +1,122 @@
+@charset "UTF-8";
+/* CSS Document */
+/* TYPOGRAPHY*/
+body {
+	background-color:#385E7E;
+	background-image: url();
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+h1 {
+	color: #FFFFFF;
+	font-size: 50px;
+	text-transform: uppercase;
+}
+
+.header{
+	background-colour: #FFF;
+	border-radius: 5px;
+}
+
+.main{
+	background-colour: #fff;
+	border-radius: 5px;
+}
+
+.item-section{
+	background-color: #FFF;
+	border-radius: 5px;
+}
+
+.footer {
+	color: white;
+	text-align: center;
+}
+
+.header {
+	text-align: center;
+}
+h1, h2, h3, p{
+font-family: 'Lato',"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+}
+#header ul {
+  display: flex;
+  justify-content: space-between;
+}#header li {
+  list-style-type: none;
+  width: 40%;
+  background-color: #F4C277;
+  border: 5px white solid;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+}
+#header {
+  text-align: center;
+}
+#footer {
+  color: white;
+  text-align: center;
+}body {
+	background-color: #385E7E;
+	background-image: url();
+	background-repeat: no-repeat;
+	background-size: cover;
+	/*Change the background to whatever suits your page!*/
+	}
+
+h1 {
+	font-size: 50px;
+	text-transform: uppercase;
+	text-align: center;
+	color: white;
+	}	
+		
+.item-section {
+	background-color: white;
+	border-radius: 10px;
+	/*border-radius causes the box borders to have a rounded edge.*/
+	margin-top: 10px;
+	/*Gives spacing from one section to another. Try increasing / decreasing this number to test what it does.*/
+	padding-top: 2px;
+	/*Changes the space from the top of the divider to the content. Try increasing / decreasing this number to test what it does.*/
+	padding-bottom: 2px;
+	padding-left: 5px;
+	}
+		
+		
+#header ul {
+/*This selection selects all unordered lists within the 'header' ID*/
+
+	display: flex;
+	/*Display flex allows the tags inside it to enter flex space.*/
+	justify-content: space-between;
+	/*Justify-content is used to space the items within the flex space*/
+	}
+		
+#header li {
+	list-style-type: none;
+	/*This property causes the dot-points next to the list to disappear*/
+	width: 40%;
+	/*A percentage value can be given to width so that it takes up 40% of the space of the parent element*/
+	background-color:#FFFFFF;
+	border: 5px white solid;
+	/*The border value is a set of 3 things: thickness of border, colour of border, line style*/
+	border-radius: 5px;
+	text-align: center;
+		}
+
+#header li a {
+	color: white;
+	text-decoration: none;
+}
+		
+#header {
+	text-align: center;
+}
+
+#footer {
+	color: white;
+	text-align: center;
+}
